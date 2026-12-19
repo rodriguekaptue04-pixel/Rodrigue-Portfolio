@@ -1,24 +1,49 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rodrigue Kaptue Tuete — Portfolio</title>
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f4f6f8;color:#17202a}
-header{background:#123c5a;color:white;padding:48px 20px;text-align:center}
-main{max-width:900px;margin:auto;padding:24px}
-.card{background:white;padding:24px;margin:20px 0;border-radius:14px}
-img{max-width:100%;border-radius:12px}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; margin: 0; background: #eef1f6; color: #17202a; line-height: 1.6; }
+.top-menu { position: sticky; top: 0; z-index: 1000; background: #0a1f44; border-bottom: 3px solid #c9a227; padding: 14px 16px; text-align: center; box-shadow: 0 2px 10px rgba(10, 31, 68, 0.25); }
+.top-menu a { color: #ffffff; text-decoration: none; font-weight: bold; margin: 0 14px; padding: 6px 4px; display: inline-block; }
+.top-menu a:hover, .top-menu a:focus { color: #e6c65c; }
+header.hero { background: linear-gradient(135deg, #071633 0%, #0a1f44 55%, #14366e 100%); color: #ffffff; padding: 90px 20px 80px; text-align: center; border-bottom: 6px solid #c9a227; }
+.hero-intro { color: #e6c65c; font-size: 1.15rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 14px; }
+header.hero h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); line-height: 1.1; margin: 0 0 18px; }
+.hero-role { color: #e6c65c; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: bold; margin: 0 0 10px; }
+.hero-subtitle { font-size: 1.15rem; margin: 0; }
+main { max-width: 900px; margin: auto; padding: 24px; }
+.card { background: #ffffff; padding: 28px; margin: 24px 0; border-radius: 14px; border-top: 5px solid #c9a227; box-shadow: 0 4px 16px rgba(10, 31, 68, 0.12); scroll-margin-top: 90px; }
+.card h2 { color: #0a1f44; margin-top: 0; padding-bottom: 8px; border-bottom: 3px solid #c9a227; }
+img, video { max-width: 100%; border-radius: 12px; }
+@media (max-width: 600px) {
+.top-menu a { margin: 2px 7px; }
+header.hero { padding: 60px 16px 52px; }
+main { padding: 14px; }
+.card { padding: 20px; }
+}
 </style>
 </head>
 <body>
-<header>
-<h1>Hi, I'm Rodrigue</h1>
-<p>Site Supervisor at Royal Holloway University</p>
+<nav class="top-menu" aria-label="Main menu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#work">Work</a>
+<a href="#basketball">Basketball</a>
+<a href="#contact">Contact</a>
+</nav>
+<header class="hero" id="home">
+<p class="hero-intro">Hi, I'm Rodrigue</p>
+<h1>Rodrigue Kaptue Tuete</h1>
+<p class="hero-role">Site Supervisor</p>
+<p class="hero-subtitle">Site Supervisor at Royal Holloway University</p>
 </header>
 <main>
-<section class="card">
+<section class="card" id="about">
 <h2>About me</h2>
 <p>I lead my team with respect, hard work and care, keeping our campus clean, safe and welcoming for every student.</p>
 <p>I am Rodrigue Kaptue, Site Supervisor at Royal Holloway University. I lead the north campus cleaning team with Nviro. My skills are team leadership, organisation and keeping students' homes clean and safe.</p>
@@ -33,20 +58,20 @@ img{max-width:100%;border-radius:12px}
 <h2>Education</h2>
 <p>2026 - Present: Computing BSc with Foundation Year, Bath Spa University (GBS Greenford).</p>
 </section>
-<section class="card">
+<section class="card" id="work">
 <h2>Selected work</h2>
 <p>My Work Presentation</p>
 <p>North Campus Cleaning</p>
 <p>Founders, George Eliot and Highfield Video</p>
 </section>
-<section class="card">
+<section class="card" id="basketball">
 <h2>Training Young People</h2>
 <p>I sometimes train young people to play basketball and work as a team.</p>
 <video controls width="100%">
 <source src="basketball-with-music.mp4" type="video/mp4">
 </video>
 </section>
-<section class="card">
+<section class="card" id="contact">
 <h2>Contact</h2>
 <p>Get in touch at Rodriguekaptue04@gmail.com</p>
 </section>
