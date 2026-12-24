@@ -20,9 +20,12 @@ main { max-width: 900px; margin: auto; padding: 24px; }
 .card { background: #ffffff; padding: 28px; margin: 24px 0; border-radius: 14px; border-top: 5px solid #c9a227; box-shadow: 0 4px 16px rgba(10, 31, 68, 0.12); scroll-margin-top: 90px; }
 .card h2 { color: #0a1f44; margin-top: 0; padding-bottom: 8px; border-bottom: 3px solid #c9a227; }
 img, video { max-width: 100%; border-radius: 12px; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 20px; }
+.skill { background: #0a1f44; color: #ffffff; padding: 22px 16px; border-radius: 14px; border-top: 5px solid #c9a227; text-align: center; font-weight: bold; } 
 @media (max-width: 600px) {
 .top-menu a { margin: 2px 7px; }
 header.hero { padding: 60px 16px 52px; }
+ 
 main { padding: 14px; }
 .card { padding: 20px; }
 }
@@ -40,7 +43,7 @@ main { padding: 14px; }
 <p class="hero-intro">Hi, I'm Rodrigue</p>
 <h1>Rodrigue Kaptue Tuete</h1>
 <p class="hero-role">Site Supervisor</p>
-<p class="hero-subtitle">Site Supervisor at Royal Holloway University</p>
+<p class="hero-subtitle">Site Supervisor at Royal Holloway University</p> <p style="margin: 28px 0 0;"><a href="#contact" style="display: inline-block; background: #c9a227; color: #071633; font-weight: bold; text-decoration: none; padding: 14px 28px; border-radius: 999px;">Contact</a></p>
 </header>
 <main>
 <section class="card" id="about">
@@ -59,6 +62,11 @@ main { padding: 14px; }
 <div style="background:#0a1f44;color:white;padding:18px;border-radius:12px;border-top:5px solid #c9a227"><h3>Penrose</h3><p>North campus team work</p></div>
 </div>
 <img src="founders-better.jpg" alt="Founders Building">
+<img src="Team meeting 1.jpg" alt="Team meeting" style="width:100%;border-radius:12px;margin-top:14px;">
+ <img src="Training.jpg" alt="Training" style="width:100%;border-radius:12px;margin-top:14px;">
+<img src="rodrigue-team-meeting-smiling.jpg" alt="Team meeting smiling" style="width:100%;border-radius:12px;margin-top:14px;">
+<img src="rodrigue-team-meeting-rota.jpg" alt="Team meeting rota" style="width:100%;border-radius:12px;margin-top:14px;">
+
 </section>
 team-picture-code.txt
 <section class="card">
@@ -90,6 +98,15 @@ team-picture-code.txt
 <source src="basketball-with-music.mp4" type="video/mp4">
 </video>
 </section>
+<section class="card" id="skills">
+<h2>My Skills</h2>
+<div class="skills">
+<div class="skill">Team Leader</div>
+<div class="skill">Cleaning Supervisor</div>
+<div class="skill">Basketball Trainer</div>
+<div class="skill">Computer Learner</div>
+</div>
+</section> 
 <section class="card" id="contact">
 <h2>Contact</h2>
 <p>Get in touch at Rodriguekaptue04@gmail.com</p>
